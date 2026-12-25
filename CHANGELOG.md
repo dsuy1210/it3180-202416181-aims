@@ -13,6 +13,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `Cart.sort_by_title()` and `Cart.sort_by_cost()` with unit tests.
 - `search_by_category()` in `aims/search.py` with unit test.
 
+## [1.0.1] - 2026-12-25
+
+### Fixed
+- Make `search_by_title()` case-insensitive (Fixes #20).
+
 ## [1.0.0] - 2026-12-25
 
 ### Added
