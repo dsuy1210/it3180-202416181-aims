@@ -1,8 +1,11 @@
+from aims import __version__
 from aims.dvd import DigitalVideoDisc
 from aims.cart import Cart
 
 
 def main():
+    print(f"AIMS-mini v{__version__}")
+
     # Create some DVDs
     dvd1 = DigitalVideoDisc("The Lion King", "Animation", "Roger Allers", 87, 19.95)
     dvd2 = DigitalVideoDisc("Star Wars", "Science Fiction", "George Lucas", 124, 24.95)
