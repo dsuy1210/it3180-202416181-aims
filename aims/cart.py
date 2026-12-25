@@ -26,6 +26,10 @@ class Cart:
         """Calculate total cost of all DVDs in cart."""
         return sum(dvd.cost for dvd in self.items)
 
+    def total_cost_with_discount(self, percent):
+        """Calculate total cost after applying a discount percentage."""
+        return self.total_cost() * percent / 100
+
     def print_cart(self):
         """Print the contents of the cart."""
         if not self.items:
