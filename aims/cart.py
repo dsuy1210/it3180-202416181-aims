@@ -43,3 +43,11 @@ class Cart:
             print(f"{i}. {dvd}")
         print(f"Total cost: {self.total_cost()} $")
         print("***************************************************")
+
+    def sort_by_title(self):
+        """Sort cart items by title ascending, then cost descending."""
+        self.items.sort(key=lambda dvd: (dvd.title.lower(), -dvd.cost))
+
+    def sort_by_cost(self):
+        """Sort cart items by cost descending, then title ascending."""
+        self.items.sort(key=lambda dvd: (-dvd.cost, dvd.title.lower()))
